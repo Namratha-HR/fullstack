@@ -1,0 +1,15 @@
+<html>
+<head>
+<title>div</title>
+<style>
+    .box{
+        border:3px dashed black;
+        border-radius:10px;
+    }
+</style>
+</head>
+<body>
+<div class="box">
+    this is a dashed border div</div>
+</body>
+</html>
